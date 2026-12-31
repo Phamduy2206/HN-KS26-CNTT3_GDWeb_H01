@@ -3,7 +3,7 @@
 - **Mã đề:** 02
 - **Họ tên:** Phạm Ngọc Duy
 - **Lớp:** HN-KS26-CNTT3
-- **Link repository:** 
+- **Link repository:** https://github.com/Phamduy2206/HN-KS26-CNTT3_GDWeb_H01.git
 - **Hệ điều hành (Windows/macOS):** Windows
 - **Trình duyệt dùng để kiểm tra (Chrome/Edge…):** Edge
 
